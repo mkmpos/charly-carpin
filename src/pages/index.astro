@@ -16,7 +16,7 @@ import Layout from '../layouts/Layout.astro';
         </div>
       </div>
       <div class="hero-image">
-        <img src="/images/hero-carpenter.jpg" alt="Carpintero trabajando en mueble personalizado" loading="eager">
+        <img src="/images/hero-carpenter.png" alt="Carpintero trabajando en mueble personalizado" loading="eager">
       </div>
     </section>
 
@@ -28,7 +28,7 @@ import Layout from '../layouts/Layout.astro';
           <div class="about-text">
             <h3>Experiencia y Calidad en Cada Proyecto</h3>
             <p>
-              Con más de [X años] de experiencia en el sector de la carpintería, Charly Carpin se ha 
+              Con más de 10 años de experiencia en el sector de la carpintería, Charly Carpin se ha 
               establecido como una referencia en Barquisimeto y toda la región de Lara para la 
               creación de muebles personalizados y trabajos de carpintería de alta calidad.
             </p>
@@ -44,16 +44,21 @@ import Layout from '../layouts/Layout.astro';
               <ul>
                 <li>🪑 Muebles personalizados para el hogar</li>
                 <li>🏢 Mobiliario comercial y de oficina</li>
+                <li>🏪 Estanterías y vitrinas para negocios</li>
                 <li>🚪 Puertas y ventanas de madera</li>
                 <li>📚 Bibliotecas y estanterías</li>
                 <li>🛏️ Dormitorios completos</li>
                 <li>🍽️ Cocinas y comedores</li>
+                <li>🎉 Decoración para eventos y fiestas</li>
+                <li>📸 Backdrops y letreros fotográficos</li>
+                <li>🎨 Decoración artística en madera</li>
+                <li>🌿 Maceteros y jardineras</li>
                 <li>🔧 Reparaciones y restauraciones</li>
               </ul>
             </div>
           </div>
           <div class="about-image">
-            <img src="/images/workshop.jpg" alt="Taller de carpintería Charly Carpin" loading="lazy">
+            <img src="/images/workshop.png" alt="Taller de carpintería Charly Carpin" loading="lazy">
           </div>
         </div>
       </div>
@@ -71,12 +76,15 @@ import Layout from '../layouts/Layout.astro';
           <button class="filter-btn" data-filter="oficina">Oficina</button>
           <button class="filter-btn" data-filter="cocina">Cocinas</button>
           <button class="filter-btn" data-filter="dormitorio">Dormitorios</button>
+          <button class="filter-btn" data-filter="comercial">Comercial</button>
+          <button class="filter-btn" data-filter="eventos">Eventos</button>
+          <button class="filter-btn" data-filter="decoracion">Decoración</button>
         </div>
         
         <div class="gallery-grid">
           <!-- Placeholder images - replace with actual work photos -->
           <div class="gallery-item" data-category="hogar">
-            <img src="/images/gallery/living-room-1.jpg" alt="Muebles de sala personalizados" loading="lazy">
+            <img src="/images/gallery/living-room-1.png" alt="Muebles de sala personalizados" loading="lazy">
             <div class="gallery-overlay">
               <h3>Sala de Estar</h3>
               <p>Muebles personalizados</p>
@@ -84,7 +92,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
           
           <div class="gallery-item" data-category="cocina">
-            <img src="/images/gallery/kitchen-1.jpg" alt="Cocina integral de madera" loading="lazy">
+            <img src="/images/gallery/kitchen-1.png" alt="Cocina integral de madera" loading="lazy">
             <div class="gallery-overlay">
               <h3>Cocina Integral</h3>
               <p>Diseño moderno en madera</p>
@@ -92,7 +100,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
           
           <div class="gallery-item" data-category="dormitorio">
-            <img src="/images/gallery/bedroom-1.jpg" alt="Dormitorio completo personalizado" loading="lazy">
+            <img src="/images/gallery/bedroom-1.png" alt="Dormitorio completo personalizado" loading="lazy">
             <div class="gallery-overlay">
               <h3>Dormitorio Principal</h3>
               <p>Set completo personalizado</p>
@@ -100,7 +108,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
           
           <div class="gallery-item" data-category="oficina">
-            <img src="/images/gallery/office-1.jpg" alt="Mobiliario de oficina en madera" loading="lazy">
+            <img src="/images/gallery/office-1.png" alt="Mobiliario de oficina en madera" loading="lazy">
             <div class="gallery-overlay">
               <h3>Oficina Ejecutiva</h3>
               <p>Mobiliario profesional</p>
@@ -108,7 +116,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
           
           <div class="gallery-item" data-category="hogar">
-            <img src="/images/gallery/dining-1.jpg" alt="Comedor familiar de madera maciza" loading="lazy">
+            <img src="/images/gallery/dining-1.png" alt="Comedor familiar de madera maciza" loading="lazy">
             <div class="gallery-overlay">
               <h3>Comedor Familiar</h3>
               <p>Madera maciza</p>
@@ -116,10 +124,61 @@ import Layout from '../layouts/Layout.astro';
           </div>
           
           <div class="gallery-item" data-category="hogar">
-            <img src="/images/gallery/library-1.jpg" alt="Biblioteca personalizada" loading="lazy">
+            <img src="/images/gallery/library-1.png" alt="Biblioteca personalizada" loading="lazy">
             <div class="gallery-overlay">
               <h3>Biblioteca</h3>
               <p>Diseño funcional</p>
+            </div>
+          </div>
+          
+          <!-- Trabajos Comerciales -->
+          <div class="gallery-item" data-category="comercial">
+            <img src="/images/gallery/commercial-shelves-1.png" alt="Estanterías comerciales para tienda" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Estanterías Comerciales</h3>
+              <p>Exhibidores para tienda</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="comercial">
+            <img src="/images/gallery/business-counter-1.png" alt="Mostrador comercial de madera" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Mostrador Comercial</h3>
+              <p>Punto de venta personalizado</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="comercial">
+            <img src="/images/gallery/display-case-1.png" alt="Vitrina exhibidora para negocio" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Vitrina Exhibidora</h3>
+              <p>Mobiliario comercial</p>
+            </div>
+          </div>
+          
+          <!-- Trabajos de Eventos -->
+          <div class="gallery-item" data-category="eventos">
+            <img src="/images/gallery/party-signs-1.png" alt="Letreros decorativos para fiestas" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Letreros de Fiestas</h3>
+              <p>Decoración para eventos</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="eventos">
+            <img src="/images/gallery/wedding-arch-1.png" alt="Arco de madera para bodas" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Arco para Bodas</h3>
+              <p>Decoración matrimonial</p>
+            </div>
+          </div>
+          
+          <!-- Trabajos de Decoración -->
+          <div class="gallery-item" data-category="decoracion">
+            <img src="/images/gallery/wooden-planters-1.png" alt="Maceteros de madera decorativos" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Maceteros Decorativos</h3>
+              <p>Jardineras personalizadas</p>
             </div>
           </div>
         </div>
