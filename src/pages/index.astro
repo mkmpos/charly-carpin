@@ -1,0 +1,501 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Charly Carpin - Carpintería Especializada | Muebles a Medida Barquisimeto, Lara">
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Charly Carpin</h1>
+        <h2>Carpintería Especializada</h2>
+        <p>Creamos muebles únicos y personalizados para tu hogar y negocio en Barquisimeto, Lara - Venezuela</p>
+        <div class="hero-cta">
+          <a href="#galeria" class="btn-primary">Ver Nuestro Trabajo</a>
+          <a href="#nosotros" class="btn-secondary">Conoce Más</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/images/hero-carpenter.jpg" alt="Carpintero trabajando en mueble personalizado" loading="eager">
+      </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="about">
+      <div class="container">
+        <h2>Sobre Charly Carpin</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Experiencia y Calidad en Cada Proyecto</h3>
+            <p>
+              Con más de [X años] de experiencia en el sector de la carpintería, Charly Carpin se ha 
+              establecido como una referencia en Barquisimeto y toda la región de Lara para la 
+              creación de muebles personalizados y trabajos de carpintería de alta calidad.
+            </p>
+            <p>
+              Nos especializamos en transformar tus ideas en realidad, creando piezas únicas que 
+              se adaptan perfectamente a tus espacios y necesidades. Desde muebles para el hogar 
+              hasta soluciones comerciales, cada proyecto es tratado con el mismo nivel de 
+              dedicación y profesionalismo.
+            </p>
+            
+            <div class="services">
+              <h4>Nuestros Servicios:</h4>
+              <ul>
+                <li>🪑 Muebles personalizados para el hogar</li>
+                <li>🏢 Mobiliario comercial y de oficina</li>
+                <li>🚪 Puertas y ventanas de madera</li>
+                <li>📚 Bibliotecas y estanterías</li>
+                <li>🛏️ Dormitorios completos</li>
+                <li>🍽️ Cocinas y comedores</li>
+                <li>🔧 Reparaciones y restauraciones</li>
+              </ul>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="/images/workshop.jpg" alt="Taller de carpintería Charly Carpin" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+      <div class="container">
+        <h2>Galería de Trabajos</h2>
+        <p class="gallery-intro">Descubre algunos de nuestros proyectos más destacados</p>
+        
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="hogar">Hogar</button>
+          <button class="filter-btn" data-filter="oficina">Oficina</button>
+          <button class="filter-btn" data-filter="cocina">Cocinas</button>
+          <button class="filter-btn" data-filter="dormitorio">Dormitorios</button>
+        </div>
+        
+        <div class="gallery-grid">
+          <!-- Placeholder images - replace with actual work photos -->
+          <div class="gallery-item" data-category="hogar">
+            <img src="/images/gallery/living-room-1.jpg" alt="Muebles de sala personalizados" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Sala de Estar</h3>
+              <p>Muebles personalizados</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="cocina">
+            <img src="/images/gallery/kitchen-1.jpg" alt="Cocina integral de madera" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Cocina Integral</h3>
+              <p>Diseño moderno en madera</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="dormitorio">
+            <img src="/images/gallery/bedroom-1.jpg" alt="Dormitorio completo personalizado" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Dormitorio Principal</h3>
+              <p>Set completo personalizado</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="oficina">
+            <img src="/images/gallery/office-1.jpg" alt="Mobiliario de oficina en madera" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Oficina Ejecutiva</h3>
+              <p>Mobiliario profesional</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="hogar">
+            <img src="/images/gallery/dining-1.jpg" alt="Comedor familiar de madera maciza" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Comedor Familiar</h3>
+              <p>Madera maciza</p>
+            </div>
+          </div>
+          
+          <div class="gallery-item" data-category="hogar">
+            <img src="/images/gallery/library-1.jpg" alt="Biblioteca personalizada" loading="lazy">
+            <div class="gallery-overlay">
+              <h3>Biblioteca</h3>
+              <p>Diseño funcional</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Info -->
+    <section class="location">
+      <div class="container">
+        <h2>Ubicación</h2>
+        <div class="location-content">
+          <div class="location-info">
+            <h3>📍 Barquisimeto, Lara - Venezuela</h3>
+            <p>
+              Atendemos en toda la ciudad de Barquisimeto y municipios cercanos de la región de Lara. 
+              ¡Contáctanos por WhatsApp para coordinar una visita sin compromiso!
+            </p>
+            <div class="contact-info">
+              <p><strong>Servicio a domicilio:</strong> Evaluación y medición gratuita</p>
+              <p><strong>Horario de atención:</strong> Lunes a Sábado, 8:00 AM - 6:00 PM</p>
+              <p><strong>Área de cobertura:</strong> Barquisimeto y municipios aledaños</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  /* Reset and base styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Hero Section */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 5%;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    gap: 3rem;
+  }
+
+  .hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #8b4513;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-content h2 {
+    font-size: 1.8rem;
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+    color: #495057;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary, .btn-secondary {
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+  }
+
+  .btn-primary {
+    background-color: #8b4513;
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background-color: #a0522d;
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    background-color: transparent;
+    color: #8b4513;
+    border: 2px solid #8b4513;
+  }
+
+  .btn-secondary:hover {
+    background-color: #8b4513;
+    color: white;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  /* Container */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  /* About Section */
+  .about {
+    padding: 5rem 0;
+    background-color: white;
+  }
+
+  .about h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #8b4513;
+    margin-bottom: 3rem;
+  }
+
+  .about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .about-text h3 {
+    font-size: 1.8rem;
+    color: #8b4513;
+    margin-bottom: 1rem;
+  }
+
+  .about-text p {
+    margin-bottom: 1.5rem;
+    color: #495057;
+    line-height: 1.7;
+  }
+
+  .services {
+    margin-top: 2rem;
+  }
+
+  .services h4 {
+    color: #8b4513;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+  }
+
+  .services ul {
+    list-style: none;
+  }
+
+  .services li {
+    padding: 0.5rem 0;
+    color: #495057;
+  }
+
+  .about-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+
+  /* Gallery Section */
+  .gallery {
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+  }
+
+  .gallery h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #8b4513;
+    margin-bottom: 1rem;
+  }
+
+  .gallery-intro {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+  }
+
+  .gallery-filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    padding: 8px 16px;
+    border: 2px solid #8b4513;
+    background-color: transparent;
+    color: #8b4513;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+
+  .filter-btn.active,
+  .filter-btn:hover {
+    background-color: #8b4513;
+    color: white;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+  }
+
+  .gallery-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover {
+    transform: translateY(-5px);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+    padding: 2rem 1.5rem 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover .gallery-overlay {
+    transform: translateY(0);
+  }
+
+  .gallery-overlay h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+  }
+
+  /* Location Section */
+  .location {
+    padding: 5rem 0;
+    background-color: white;
+  }
+
+  .location h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #8b4513;
+    margin-bottom: 3rem;
+  }
+
+  .location-info h3 {
+    color: #8b4513;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .location-info p {
+    color: #495057;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-info {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+  }
+
+  .contact-info p {
+    margin-bottom: 0.5rem;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+    }
+
+    .hero-content h2 {
+      font-size: 1.4rem;
+    }
+
+    .about-content {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .gallery-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .gallery-filters {
+      justify-content: center;
+    }
+
+    .container {
+      padding: 0 1rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+
+    .btn-primary, .btn-secondary {
+      width: 100%;
+      text-align: center;
+    }
+
+    .hero-cta {
+      flex-direction: column;
+    }
+  }
+</style>
+
+<script>
+  // Gallery filter functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        filterBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        galleryItems.forEach(item => {
+          const htmlItem = item as HTMLElement;
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            htmlItem.style.display = 'block';
+          } else {
+            htmlItem.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+</script>
